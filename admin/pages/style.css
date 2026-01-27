@@ -1,0 +1,51 @@
+form{
+	width: 30%;
+	margin: 100px auto;
+	padding: 30px;
+	
+}
+
+
+input{
+	width: 100%;
+	border: 1px solid white;
+	display: block;
+	padding: 5px 10px;
+	border-radius: 10px;
+}
+
+button{
+	border: none;
+	padding: 10px;
+	border-radius: 10px;
+	background-color: #f44336;
+	color: white;
+	margin: auto;
+}
+
+table{
+	width: 60%;
+
+	margin: 100px auto;
+	color: white;
+
+}
+td{
+	height:50px;
+	vertical-align: center;
+	border:1px solid white;
+	text-align: center;
+}
+th{
+	height:50px;
+	vertical-align: center;
+	border:1px solid white;
+	text-align: center;
+}
+ a:link{
+  color: white;
+  text-decoration: underline;
+  text-transform: bold;
+}
+
+
